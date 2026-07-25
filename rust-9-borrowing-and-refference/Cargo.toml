@@ -1,0 +1,6 @@
+[package]
+name = "rust-9-borrowing-and-refference"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
